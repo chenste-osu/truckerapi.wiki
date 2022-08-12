@@ -390,3 +390,107 @@ Path Parameters:
     "Error": "Request must be in application/json format"
 
 }
+
+### Delete a Truck
+### DELETE /trucks/:truck_id:
+
+## Request
+
+Path Parameters
+
+| Name | Description |
+| --- | --- |
+| truck_id | ID of the truck |
+
+| | |
+| --- | --- |
+| Request Body: | None |
+
+## Response
+
+| Success | Failure |
+| --- | --- |
+| No Body | application/json |
+
+| Outcome | Status Code | Notes |
+| --- | --- | --- |
+| Success | 204 No Content| |
+| Failure | 403 Forbidden | Provided JWT does not match the owner of the truck |
+| Failure | 404 Not Found | truck_id does not exist in database |
+
+### Success Example
+
+**Status: 204 No Content**
+
+### Failure Example
+
+**Status: 403 Forbidden**
+
+{
+
+    "Error": "JWT is valid, but the truck is owned by someone else"
+
+}
+
+**Status: 404 Not Found**
+
+{
+
+    "Error": "No truck with this truck_id exists"
+
+}
+
+# Assign load to a Truck
+# PUT /trucks/:truck_id:/loads/:load_id:
+
+## Request
+
+Path Parameters:
+
+| Name | Description |
+| --- | --- |
+| truck_id | ID of the truck |
+| load_id | ID of the load |
+
+| | |
+| --- | --- |
+| Request Body: | None |
+
+## Response
+
+| Success | Failure |
+| --- | --- |
+| No Body | application/json |
+
+| Outcome | Status Code | Notes |
+| --- | --- | --- |
+| Success | 204 No Content| |
+| Failure | 403 Forbidden | Load is already loaded on. Load must be removed before it can be assigned to a Truck. |
+| Failure | 404 Not Found | truck_id does not exist in database |
+
+### Success Example
+
+**Status: 204 No Content**
+
+### Failure Examples
+
+**Status: 403 Forbidden**
+
+{
+
+    "Error": "JWT is valid, but the truck is owned by someone else"
+
+}
+
+**Status: 404 Not Found**
+
+{
+
+    "Error": "No truck with this truck_id exists"
+
+}
+
+### Remove Load from a Truck
+
+
+
