@@ -490,8 +490,8 @@ Path Parameters:
 
 }
 
-### Remove Load from a Truck
-### DELETE /trucks/:truck_id:/loads/:load_id:
+# Remove Load from a Truck
+# DELETE /trucks/:truck_id:/loads/:load_id:
 
 ## Request
 
