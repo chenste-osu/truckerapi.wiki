@@ -391,8 +391,8 @@ Path Parameters:
 
 }
 
-### Delete a Truck
-### DELETE /trucks/:truck_id:
+# Delete a Truck
+# DELETE /trucks/:truck_id:
 
 ## Request
 
