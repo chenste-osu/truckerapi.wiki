@@ -491,6 +491,43 @@ Path Parameters:
 }
 
 ### Remove Load from a Truck
+### DELETE /trucks/:truck_id:/loads/:load_id:
 
+## Request
 
+Path Parameters:
 
+| Name | Description |
+| --- | --- |
+| truck_id | ID of the truck |
+| load_id | ID of the load |
+
+| | |
+| --- | --- |
+| Request Body: | None |
+
+## Response
+
+| Success | Failure |
+| --- | --- |
+| No Body | application/json |
+
+| Outcome | Status Code | Notes |
+| --- | --- | --- |
+| Success | 204 No Content| |
+| Failure | 403 Forbidden | Load is already loaded on. Load must be removed before it can be assigned to a Truck. |
+| Failure | 404 Not Found | truck_id or load_id does not exist in database |
+
+### Success Example
+
+**Status: 204 No Content**
+
+### Failure Example
+
+**Status: 404 Not Found**
+
+{
+
+    "Error": "No truck with this truck_id exists"
+
+}
