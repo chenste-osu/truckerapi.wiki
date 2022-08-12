@@ -283,7 +283,7 @@ This route has no path parameters
 
 }
 
-# EDIT a Truck
+# Edit a Truck
 # PATCH /trucks/:truck_id:
 
 ## Request
