@@ -55,7 +55,7 @@ This route has no Path Parameters
     "quantity": 50,
     "carrier": null,
     "id": 6196328497414144,
-    "self": "http://localhost:8080/loads/6196328497414144"
+    "self": "https://chenste-project.uk.r.appspot.com/loads/6196328497414144"
 
 }
 
