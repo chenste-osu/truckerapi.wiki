@@ -161,7 +161,7 @@ Path Parameters:
 
 }
 
-# Get all Loads
+# Get All Loads
 # GET /loads
 
 ## Request
