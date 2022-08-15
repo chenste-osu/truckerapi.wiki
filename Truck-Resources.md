@@ -394,6 +394,8 @@ Path Parameters:
 # Delete a Truck
 # DELETE /trucks/:truck_id:
 
+Note that if you delete a truck, all related loads will update their carrier to None (null).
+
 ## Request
 
 Path Parameters
@@ -440,8 +442,10 @@ Path Parameters
 
 }
 
-# Assign load to a Truck
+# Assign Load to a Truck
 # PUT /trucks/:truck_id:/loads/:load_id:
+
+Appends the provided load to the Truck's load array. Note that this route is unprotected so a JWT in the Authorization Header is not required
 
 ## Request
 
