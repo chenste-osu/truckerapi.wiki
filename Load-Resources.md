@@ -101,3 +101,17 @@ This route has no Path Parameters
     "Error": "Request must be in application/json format"
 
 }
+
+# Get a Load
+# GET /loads/:load_id:
+
+## Request
+
+This route has no Path Parameters 
+
+| | |
+| --- | --- |
+| Request Body: | REQUIRED: volume, item, quantity |
+| Request Body Format: | application/json |
+| Request Headers: | Content-Type: application/json |
+| | Accept: application/json |
