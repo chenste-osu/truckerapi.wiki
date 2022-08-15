@@ -339,6 +339,8 @@ Status: 415 Unsupported Media Type
 # Delete a Load
 # DELETE /loads/:load_id:
 
+Note that if you delete a load, the load will also be removed from the carrier it was previously on.
+
 Path Parameters:
 
 | Name | Description |
