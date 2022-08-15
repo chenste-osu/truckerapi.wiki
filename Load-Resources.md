@@ -241,4 +241,137 @@ This route has no Path Parameters
 
 ### Failure Examples
 
+**Status: 406 Not Acceptable**
 
+{
+
+    "Error": "Request Accept header has a MIME type that is not supported"
+
+}
+
+# Edit a Load
+# PATCH /loads/:load_id:
+
+Path Parameters:
+
+| Name | Description |
+| --- | --- |
+| load_id | ID of the load |
+
+| | |
+| --- | --- |
+| Request Body: | Required |
+| Request Body Format: | application/json |
+| Request Headers: | Accept: application/json |
+| | Content-Type: application/json |
+
+### Request JSON Attributes 
+
+| Name | Description | Required? |
+| --- | --- | --- |
+| volume | The volume of the load | At least 1 of these 3 properties is required |
+| item | The item name or description | At least 1 of these 3 properties is required |
+| quantity | Quantity of the items being loaded | At least 1 of these 3 properties is required |
+
+## Response
+
+| | |
+| --- | --- |
+| Response Body Format: | application/json |
+
+| Outcome | Status Code | Notes |
+| --- | --- | --- |
+| Success | 200 OK | |
+| Failure | 400 Bad Request | If the request does not have at least one of the body attributes, the load is not updated and 400 status code is returned. |
+| Failure | 404 Not Found | No truck with this load_id exists |
+| Failure | 406 Not Acceptable | Request must have application/json in accept header |
+| Failure | 415 Unsupported Media Type | Request must be in application/json format |
+
+### Success Example
+
+Status: 200 OK
+
+{
+
+    "id": 6196328497414144,
+    "carrier": null,
+    "self": "http://localhost:8080/loads/6196328497414144",
+    "volume": 1,
+    "item": "dragon fruit",
+    "quantity": 1
+
+}
+
+### Failure Examples
+
+Status: 400 Bad Request
+
+{
+
+    "Error": "The request object is missing at least one of the required attributes. Request must have volume, item, and quantity attributes"
+
+}
+
+Status: 404 Not Found
+
+{
+
+    "Error": "No load with this load_id exists"
+
+}
+
+Status: 406 Not Acceptable
+
+{
+
+    "Error": "Request Accept header has a MIME type that is not supported"
+
+}
+
+Status: 415 Unsupported Media Type
+
+{
+
+    "Error": "Request must be in application/json format"
+
+}
+
+# Delete a Load
+# DELETE /loads/:load_id:
+
+Path Parameters:
+
+| Name | Description |
+| --- | --- |
+| load_id | ID of the load |
+
+| | |
+| --- | --- |
+| Request Body: | None |
+
+## Response 
+
+Response Body Format
+
+| Success | Failure |
+| --- | --- |
+| No Body | application/json |
+
+| Outcome | Status Code | Notes |
+| --- | --- | --- |
+| Success | 200 OK | |
+| Failure | 404 Not Found | load_id does not exist in the database |
+
+### Success Example
+
+**Status: 204 No Content**
+
+### Failure Example
+
+**Status: 404 Not Found**
+
+{
+
+   "Error": "No load with this load_id exists"
+
+}
