@@ -58,7 +58,7 @@ This route has no Path Parameters
     "public": true,
     "loads": [],
     "id": 5650452045627392,
-    "self": "http://localhost:8080/trucks/5650452045627392"
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5650452045627392"
 
 }
 
@@ -147,7 +147,7 @@ Path Parameters:
     "id": 5182803792625664,
     "public": true,
     "loads": [],
-    "self": "http://localhost:8080/trucks/5182803792625664"
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5182803792625664"
 
 }
 
@@ -214,7 +214,7 @@ This route has no path parameters
     "length": 5,
     "type": "crazy truck",
     "id": 5102723456303104,
-    "self": "http://localhost:8080/trucks/5102723456303104",
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5102723456303104",
     "public": true,
     "name": "fillertruck1"
     },
@@ -227,11 +227,11 @@ This route has no path parameters
     "id": 5149887163269120,
     "public": true,
     "loads": [],
-    "self": "http://localhost:8080/trucks/5149887163269120"
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5149887163269120"
     },
     {
     "loads": [],
-    "self": "http://localhost:8080/trucks/5182803792625664",
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5182803792625664",
     "id": 5182803792625664,
     "name": "fillertruck2",
     "owner": "auth0|629e9bc249088900681fdf3c",
@@ -245,13 +245,13 @@ This route has no path parameters
     "length": 1,
     "type": "normal truck",
     "id": 5650452045627392,
-    "self": "http://localhost:8080/trucks/5650452045627392",
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5650452045627392",
     "name": "pubtruck1",
     "public": true
     },
     {
     "id": 5658646574792704,
-    "self": "http://localhost:8080/trucks/5658646574792704",
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5658646574792704",
     "public": false,
     "name": "privtruck1",
     "loads": [],
@@ -261,7 +261,7 @@ This route has no path parameters
     }
     ],
     "total_num": 6,
-    "next": "http://localhost:8080/trucks?limit=5&offset=5"
+    "next": "https://chenste-project.uk.r.appspot.com/trucks?limit=5&offset=5"
 
 }
 
@@ -344,7 +344,7 @@ Path Parameters:
     "owner": "auth0|629e9bc249088900681fdf3c",
     "length": 6,
     "id": 5182803792625664,
-    "self": "http://localhost:8080/trucks/5182803792625664",
+    "self": "https://chenste-project.uk.r.appspot.com/trucks/5182803792625664",
     "public": true
 
 }
