@@ -32,14 +32,14 @@ This route has no Path Parameters
     [
         {
             "nickname": "tester1",
-            "self": "http://localhost:8080/userinfo/owners/auth0|629e9bc249088900681fdf3c",
+            "self": "https://chenste-project.uk.r.appspot.com/userinfo/owners/auth0|629e9bc249088900681fdf3c",
             "name": "tester1@chaos.com",
             "id": "auth0|629e9bc249088900681fdf3c"
         },
         {
             "name": "tester2@chaos.com",
             "nickname": "tester2",
-            "self": "http://localhost:8080/userinfo/owners/auth0|629e9bf04925f7006897249e",
+            "self": "https://chenste-project.uk.r.appspot.com/userinfo/owners/auth0|629e9bf04925f7006897249e",
             "id": "auth0|629e9bf04925f7006897249e"
         }
     ]
@@ -92,7 +92,7 @@ Path Parameters:
 
     "name": "tester2@chaos.com",
     "nickname": "tester2",
-    "self": "http://localhost:8080/userinfo/owners/auth0|629e9bf04925f7006897249e"
+    "self": "https://chenste-project.uk.r.appspot.com/userinfo/owners/auth0|629e9bf04925f7006897249e"
 
 }
 
@@ -102,7 +102,7 @@ Path Parameters:
 
 {
 
-    "Error": "No truck with this truck_id exists"
+    "Error": "No owner with this owner_id exists"
 
 }
 
